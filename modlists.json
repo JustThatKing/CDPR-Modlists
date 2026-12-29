@@ -59,21 +59,21 @@
     "links": {
       "image": "https://raw.githubusercontent.com/z9er/CyberpunkTHING/main/resources/blue%20black%20background%20dot%20pattern%202.png",
       "readme": "https://raw.githubusercontent.com/z9er/CyberpunkTHING/main/Readme.md",
-      "download": "https://authored-files.wabbajack.org/Welcome to Night City.wabbajack_d09afb51-450d-49e7-9d78-6912f1a43e87",
+      "download": "https://authored-files.wabbajack.org/Welcome to Night City.wabbajack_af253690-7cbe-41bc-9647-31ceeb338d1f",
       "machineURL": "CyberpunkTHING",
       "discordURL": "https://discord.gg/eJdMQKnQVt"
     },
     "download_metadata": {
-      "Hash": "Ed8BiK+SsAI=",
-      "Size": 2626131,
-      "NumberOfArchives": 369,
-      "SizeOfArchives": 662118712,
-      "NumberOfInstalledFiles": 5894,
-      "SizeOfInstalledFiles": 989743640
+      "Hash": "pD5i6RUfgEo=",
+      "Size": 2713481,
+      "NumberOfArchives": 396,
+      "SizeOfArchives": 859305307,
+      "NumberOfInstalledFiles": 6106,
+      "SizeOfInstalledFiles": 1213694359
     },
-    "version": "4.8.4",
+    "version": "4.8.5",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-11-06T11:36:15.7110304Z",
+    "dateUpdated": "2026-12-29T10:36:17.617825Z",
     "repositoryName": ""
   }
 ]
